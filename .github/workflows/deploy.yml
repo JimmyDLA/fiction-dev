@@ -3,6 +3,7 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches:
+      - master
       - dev
   workflow_dispatch:
 
@@ -39,6 +40,9 @@ jobs:
 
       - name: Build project
         run: npm run build
+        env:
+          BASE_PATH: /fiction-dev/
+          VITE_FORM_ENDPOINT: ${{ vars.VITE_FORM_ENDPOINT }}
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

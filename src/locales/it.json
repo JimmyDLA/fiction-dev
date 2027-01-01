@@ -1,225 +1,161 @@
 {
   "nav": {
-    "development": "Sviluppo",
+    "primary": "Principale",
+    "about": "Chi siamo",
     "services": "Servizi",
-    "about": "Chi Siamo",
-    "contact": "Contatti"
+    "process": "Processo",
+    "work": "Lavori",
+    "testimonials": "Testimonianze",
+    "contact": "Contatti",
+    "cta": "Scrivici",
+    "language": "Lingua",
+    "light_mode": "Passa al tema chiaro",
+    "dark_mode": "Passa al tema scuro",
+    "open_menu": "Apri menu",
+    "close_menu": "Chiudi menu",
+    "skip": "Vai al contenuto"
   },
   "hero": {
-    "making": "Rendere",
-    "imagination": "L'Immaginazione",
-    "reality": "Realtà.",
-    "subtitle": "Sviluppiamo software che supera i limiti e scala all’infinito.",
-    "start_project": "Inizia Progetto",
-    "explore_solutions": "Esplora Soluzioni"
+    "eyebrow": "Piccolo studio software",
+    "making": "Rendiamo",
+    "imagination": "l'immaginazione",
+    "reality": "realtà.",
+    "subtitle": "Fiction Dev progetta e costruisce siti, app e strumenti interni per piccole imprese e team in crescita. Ambito chiaro, collaborazione diretta e software davvero utilizzabile.",
+    "cta_primary": "Inizia una conversazione",
+    "cta_secondary": "Vedi i lavori selezionati",
+    "card": "Uno studio vicino al lavoro per software pratico: siti, app per i clienti e gli strumenti che tengono in moto un'attività."
   },
   "about": {
-    "title_start": "Non scriviamo solo codice.",
-    "title_middle": "Progettiamo",
-    "title_end": "soluzioni digitali.",
-    "p1": "Fiction Development colma il divario tra requisiti tecnici complessi ed esperienze utente intuitive.",
-    "p2": "Dalle startup alle grandi imprese, costruiamo la realtà sottostante che alimenta la tua presenza digitale.",
-    "projects": "Progetti",
-    "satisfaction": "Soddisfazione",
-    "support": "Supporto"
+    "eyebrow": "Chi siamo",
+    "title": "Un piccolo studio che resta vicino al lavoro.",
+    "p1": "Fiction Development aiuta a trasformare un'idea in software utilizzabile. Lavoriamo con titolari e piccoli team che vogliono qualcosa di più curato di un template e più accessibile di una grande agenzia.",
+    "p2": "Parli con chi costruisce il prodotto. Teniamo l'ambito onesto, avanziamo a passi visibili e lasciamo qualcosa di manutenibile.",
+    "point1_title": "Collaborazione diretta",
+    "point1_body": "Niente catena di intermediari. Lavori con lo studio, ricevi risposte chiare e vedi i progressi.",
+    "point2_title": "Ambito chiaro",
+    "point2_body": "Concordiamo prima ciò che conta, lo mettiamo per iscritto e evitiamo che gli extra allunghino i tempi.",
+    "point3_title": "Fatto per durare",
+    "point3_body": "Codice leggibile, hosting sensato e note perché il progetto non resti una scatola nera dopo il lancio.",
+    "point4_title": "Supporto dopo il lancio",
+    "point4_body": "Il lancio è l'inizio dell'uso reale. Possiamo restare per correzioni, piccoli miglioramenti e la versione successiva."
   },
   "services": {
-    "title": "Capacità.",
-    "more_info": "Più Info",
-    "example_label": "Esempio",
-    "click_more": "Clicca per saperne di più",
+    "eyebrow": "Servizi",
+    "title": "Cosa possiamo costruire con te",
+    "subtitle": "La maggior parte dei progetti combina più di queste aree. Consigliamo prima la versione più piccola e utile.",
+    "more": "Vedi esempi",
+    "example": "Progetti tipici",
+    "details": "Come aiutiamo",
+    "flip_back": "Mostra il fronte della scheda {{title}}",
     "items": {
-      "web_development": {
-        "title": "Sviluppo Web",
-        "description": "Siti web ad alte prestazioni costruiti con framework moderni.",
-        "details": "Costruiamo siti veloci e belli che funzionano perfettamente su telefoni, tablet e computer.",
-        "example": "Portfolio Personali, Siti Ristoranti, E-commerce."
+      "web": {
+        "title": "Sviluppo web",
+        "description": "Siti e applicazioni web veloci e accessibili su telefono, tablet e computer.",
+        "example": "Siti vetrina, pagine di prenotazione, aree membri e piccoli negozi online.",
+        "details": "Progettiamo le pagine, costruiamo il front end e colleghiamo gli strumenti che già usi."
       },
-      "mobile_apps": {
-        "title": "App Mobili",
-        "description": "Applicazioni native e multipiattaforma per iOS e Android.",
-        "details": "App personalizzate per iPhone e Android che i tuoi clienti possono scaricare.",
-        "example": "App Fitness, Delivery, Social Network."
+      "mobile": {
+        "title": "App mobili",
+        "description": "App multipiattaforma per iOS e Android quando un sito non è la scelta giusta.",
+        "example": "Strumenti di pianificazione, app sul campo, fidelity e prodotti companion semplici.",
+        "details": "Ti aiutiamo a capire se serve davvero un'app, poi la costruiamo e la prepariamo per gli store."
       },
-      "backend_solutions": {
-        "title": "Soluzioni Backend",
-        "description": "Architetture scalabili e design API robusto.",
-        "details": "Il 'motore' sotto il cofano. Assicuriamo che i tuoi dati siano elaborati velocemente e in sicurezza.",
-        "example": "Sistemi di Login, Pagamenti, Live Chat."
+      "backend": {
+        "title": "Soluzioni backend",
+        "description": "Account, pagamenti e logica di business dietro il prodotto.",
+        "example": "Login, checkout Stripe, strumenti di amministrazione e integrazioni.",
+        "details": "Teniamo il server comprensibile così i cambiamenti futuri non richiedono di ricominciare da capo."
       },
-      "database_design": {
-        "title": "Design Database",
-        "description": "Strutture dati ottimizzate per esigenze crescenti.",
-        "details": "Organizziamo i dati del tuo business in modo sicuro e facile da trovare.",
-        "example": "CRM, Cataloghi Prodotti, Storico Ordini."
+      "database": {
+        "title": "Progettazione database",
+        "description": "Modelli di dati chiari per clienti, ordini e magazzino.",
+        "example": "CRM, cataloghi, prenotazioni e tabelle di report.",
+        "details": "Organizziamo i dati intorno a come lavori, con backup e accessi in mente."
       },
-      "cloud_infrastructure": {
-        "title": "Infrastruttura Cloud",
-        "description": "Deployment sicuri su AWS, Google Cloud o Azure.",
-        "details": "Ospitiamo il tuo software su server affidabili per essere online 24/7.",
-        "example": "Hosting Blog, Backup Automatici, App Scalabili."
+      "cloud": {
+        "title": "Infrastruttura cloud",
+        "description": "Hosting, deploy e backup senza complessità inutile.",
+        "example": "Siti statici, piccole web app, ambienti di prova e deploy automatici.",
+        "details": "Scegliamo un hosting adatto al progetto e un percorso sicuro per pubblicare gli aggiornamenti."
       },
-      "cybersecurity": {
-        "title": "Cybersecurity",
-        "description": "Implementazione delle migliori pratiche di sicurezza.",
-        "details": "Chiudiamo le porte digitali per tenere fuori gli hacker.",
-        "example": "Login Sicuro, Crittografia, Protezione Spam."
+      "security": {
+        "title": "Sicurezza informatica",
+        "description": "Protezioni pratiche per accessi, dati dei clienti e operatività quotidiana.",
+        "example": "Login a due fattori, HTTPS, privilegi minimi, antispam e form più sicuri.",
+        "details": "Applichiamo i fondamentali che evitano errori comuni. Non sostituisce un audit di sicurezza dedicato."
       }
     }
   },
   "process": {
-    "title": "Il Nostro Processo",
-    "subtitle": "Dal concetto al lancio, seguiamo una pipeline completa garantendo qualità.",
+    "eyebrow": "Processo",
+    "title": "Un modo semplice per passare dall'idea al lancio",
+    "subtitle": "Quattro passi, check-in regolari e nessuna sorpresa su cosa succede dopo.",
+    "step": "Passo {{number}}",
     "design": {
       "title": "Design",
-      "subtitle": "Creare Brillantezza Visiva",
-      "description": "Ogni grande prodotto inizia con una visione. Diamo forma all'emozione.",
-      "stat1": "Design Consegnati",
-      "stat2": "Componenti Riutilizzabili",
-      "stat3": "Iterazioni Creative"
+      "description": "Chiariamo il pubblico, il bisogno e le schermate che contano. Rivedi un prototipo semplice prima del codice di produzione.",
+      "points": ["Obiettivi e ambito", "Wireframe", "Prototipo cliccabile"]
     },
-    "development": {
-      "title": "Sviluppare",
-      "subtitle": "Architettura e Arte",
-      "description": "Traduciamo il potenziale in performance. React e Node.js per app veloci.",
-      "stat1": "Qualità Codice",
-      "stat2": "Copertura Test",
-      "stat3": "Performance"
+    "build": {
+      "title": "Sviluppo",
+      "description": "Realizziamo l'ambito concordato in cicli brevi. Vedi software funzionante, non solo aggiornamenti di stato.",
+      "points": ["Rilasci iterativi", "Anteprime condivise", "Codice leggibile"]
     },
     "test": {
       "title": "Test",
-      "subtitle": "La Perfezione è lo Standard",
-      "description": "Non speriamo solo che funzioni; lo proviamo. Test automatizzati rigorosi.",
-      "stat1": "Copertura Test",
-      "stat2": "Bug Eliminati",
-      "stat3": "Affidabilità"
+      "description": "Controlliamo i flussi principali, correggiamo ciò che troviamo e ti chiediamo di provare il prodotto come farebbe un utente reale.",
+      "points": ["Flussi principali", "Controlli su più dispositivi", "Correzioni prima del lancio"]
     },
     "launch": {
       "title": "Lancio",
-      "subtitle": "Quando Lanciamo, Voliamo",
-      "description": "Andare online è una dichiarazione. Con test rigidi e monitoraggio 24/7.",
-      "stat1": "Uptime",
-      "stat2": "Grado Sicurezza",
-      "stat3": "Supporto Clienti"
+      "description": "Pubblichiamo, verifichiamo il sito o l'app online e ti consegniamo account e note per andare avanti.",
+      "points": ["Deploy in produzione", "Note di consegna", "Supporto opzionale"]
     }
   },
-  "quote": {
-    "title": "Hai bisogno di un preventivo?",
-    "subtitle": "Ottieni una stima per il tuo progetto in secondi con il nostro wizard interattivo.",
-    "cta": "Richiedi Preventivo"
+  "work": {
+    "eyebrow": "Lavori selezionati",
+    "title": "I progetti compariranno qui",
+    "subtitle": "Queste schede sono segnaposto etichettati finché non vengono aggiunti lavori reali.",
+    "placeholder_badge": "Segnaposto",
+    "view": "Vedi progetto"
   },
-  "wizard": {
-    "steps": {
-      "service": "Cosa vuoi costruire?",
-      "details": "Dettagli del Progetto",
-      "app_details": "Dettagli App",
-      "web_details": "Dettagli Web",
-      "contact": "Quasi finito! Dove inviamo il preventivo?",
-      "summary": "Pronto per l'invio?",
-      "success_subtitle": "Esamineremo le tue richieste e ti risponderemo entro 24 ore."
-    },
-    "services": {
-      "web": "Applicazione Web",
-      "web_desc": "Siti web, SaaS, Portfolio",
-      "mobile": "App Mobile",
-      "mobile_desc": "iOS, Android, Multipiattaforma",
-      "backend": "API Backend",
-      "backend_desc": "Logica server, Database",
-      "other": "Altro / Consulenza",
-      "other_desc": "Cloud, Sicurezza, Personalizzato"
-    },
-    "labels": {
-      "target_platform": "Piattaforma Target",
-      "website_type": "Tipo di Sito Web",
-      "project_focus": "Obiettivo del Progetto",
-      "features": "Funzionalità Chiave",
-      "timeline": "Tempistiche",
-      "budget": "Budget Stimato",
-      "details": "Altro?",
-      "name": "Nome",
-      "email": "Email"
-    },
-    "placeholders": {
-      "details": "Descrivi brevemente la tua idea o requisiti specifici...",
-      "name": "Il Tuo Nome",
-      "email": "tua@email.com"
-    },
-    "options": {
-      "timeline": {
-        "default": "Seleziona durata",
-        "asap": "URGENTE (Rush)",
-        "months_1_2": "1-2 Mesi",
-        "months_3_6": "3-6 Mesi",
-        "months_6_plus": "6+ Mesi"
-      },
-      "budget": {
-        "default": "Seleziona range",
-        "k1_5": "$1k - $5k",
-        "k5_10": "$5k - $10k",
-        "k10_25": "$10k - $25k",
-        "k25_plus": "$25k+"
-      }
-    },
-    "buttons": {
-      "back": "Indietro",
-      "next": "Avanti",
-      "review": "Rivedi",
-      "submit": "Invia Richiesta",
-      "edit": "Modifica"
-    },
-    "validation": {
-      "name_required": "Il nome è richiesto",
-      "email_required": "L'email è richiesta",
-      "email_invalid": "Inserisci un'email valida"
-    },
-    "review": {
-      "service_type": "Tipo di Servizio",
-      "platforms": "Piattaforme",
-      "features": "Funzionalità",
-      "timeline": "Tempo",
-      "budget": "Budget",
-      "contact": "Contatto"
-    },
-    "success_modal": {
-      "title": "Richiesta Inviata!",
-      "message": "Grazie per aver iniziato il tuo progetto con noi. Ti contatteremo a breve.",
-      "button": "Torna alla Home"
-    },
-    "nav": {
-      "service": "Servizio",
-      "details": "Dettagli",
-      "contact": "Contatto",
-      "review": "Riepilogo"
-    },
-    "live_quote": {
-      "title": "Preventivo Live",
-      "empty_state": "Seleziona opzioni per vedere i dettagli",
-      "base_service": "Servizio Base",
-      "platforms_type": "Piattaforme e Tipo",
-      "addons_promo": "Extra (Primi 3 Gratuiti)",
-      "included": "(Incluso)",
-      "estimated_range": "Range Stimato",
-      "disclaimer": "*Il preventivo finale può variare in base a requisiti specifici."
-    }
+  "testimonials": {
+    "eyebrow": "Testimonianze",
+    "title": "Cosa dicono i clienti",
+    "subtitle": "Queste citazioni sono segnaposto etichettati finché non vengono aggiunte testimonianze reali e autorizzate.",
+    "placeholder_badge": "Segnaposto"
   },
   "contact": {
-    "title": "Pronto per il futuro?",
-    "subtitle": "Parliamo di come possiamo elevare il tuo business.",
+    "eyebrow": "Contatti",
+    "title": "Raccontaci cosa vuoi creare.",
+    "subtitle": "Invia una breve nota sul progetto. Risponderemo con domande, un passo successivo o un orario per parlare.",
     "name": "Nome",
     "email": "Email",
-    "message": "Messaggio",
-    "placeholder_name": "Mario Rossi",
-    "placeholder_email": "mario@esempio.com",
-    "placeholder_message": "Raccontaci del tuo progetto...",
-    "btn_send": "Invia Messaggio",
-    "btn_sending": "Invio...",
-    "error_fill": "Compila tutti i campi.",
-    "error_send": "Invio fallito. Riprova più tardi.",
-    "success": "Messaggio inviato con successo!",
-    "success_modal": {
-      "title": "Messaggio Inviato!",
-      "message": "Grazie per averci contattato. Ti risponderemo entro 24 ore.",
-      "button": "Chiudi"
-    }
+    "company": "Azienda (opzionale)",
+    "message": "Dettagli del progetto",
+    "send": "Invia messaggio",
+    "sending": "Invio…",
+    "error_fill": "Aggiungi nome, email e un breve messaggio.",
+    "error_email": "Inserisci un indirizzo email valido.",
+    "success": "Grazie — il messaggio è in viaggio. Ti risponderemo presto.",
+    "success_mailto": "Dovrebbe aprirsi l'app email con il messaggio pronto. In caso contrario, usa l'indirizzo in questa pagina.",
+    "email_label": "Email",
+    "email_placeholder": "L'email dello studio sarà disponibile a breve.",
+    "error_name": "Inserisci il tuo nome.",
+    "error_message": "Aggiungi una breve nota sul progetto.",
+    "error_send": "Non è stato possibile inviare il messaggio. Riprova più tardi.",
+    "error_unconfigured": "Il contatto non è ancora collegato. Torna presto.",
+    "phone_label": "Telefono",
+    "book_label": "Prenota una chiamata",
+    "book_cta": "Apri la pagina di prenotazione",
+    "form_setup_note": "Stiamo collegando il modulo di contatto. Pubblicheremo qui a breve un'email dello studio."
+  },
+  "footer": {
+    "explore": "Esplora",
+    "links": "Piè di pagina",
+    "contact": "Contatti",
+    "email_placeholder": "Email dello studio in arrivo",
+    "book": "Prenota una chiamata",
+    "rights": "Tutti i diritti riservati."
   }
 }

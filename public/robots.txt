@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jimmydla.github.io/fiction-dev/sitemap.xml

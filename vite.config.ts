@@ -4,7 +4,9 @@ import tailwindcss from '@tailwindcss/vite';
 import path from 'path';
 
 export default defineConfig({
-  base: process.env.BASE_PATH || (process.env.NODE_ENV === 'production' ? '/fiction-dev/' : '/'),
+  // GitHub Pages is served from /fiction-dev/. Local `vite` stays at /.
+  // Override with BASE_PATH=/fiction-dev/ for production Pages builds.
+  base: process.env.BASE_PATH || '/',
   server: {
     host: '::',
     port: 8080,
@@ -17,6 +19,6 @@ export default defineConfig({
   },
   build: {
     outDir: 'dist',
-    emptyOutDir: true, // Clears the dist folder before building
+    emptyOutDir: true,
   },
 });
